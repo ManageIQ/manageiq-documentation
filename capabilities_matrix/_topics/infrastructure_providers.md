@@ -7,8 +7,8 @@
 | Compute Inventory                                            | ✅      | ✅          | ✅    | ✅ (Nodes and Services) | ✅            | ✅             | ✅     | ✅       |
 | Network Inventory                                            | ✅      | ✅ (OVN)    | ✅    | ❌                      | ✅            | ❌             | ❌     | ✅       |
 | Storage Inventory                                            | ✅      | ❌          | ✅    | ❌                      | ✅            | ✅             | ✅     | ✅       |
-| Events                                                       | ✅      | ✅          | ❌    | ✅                      | ✅            | ❌             | ❌     | ❌       |
-| Metrics                                                      | ✅      | ✅          | ❌    | ✅                      | ✅            | ✅             | ❌     | ❌       |
+| Events                                                       | ✅      | ✅          | ❌    | ✅                      | ✅            | ❌             | ❌     | ✅       |
+| Metrics                                                      | ✅      | ✅          | ❌    | ✅                      | ✅            | ✅             | ❌     | ✅       |
 | Forensic Analysis (SmartState)                               | ✅      | ✅          | ❌    | ✅ (Nodes)              | ❌            | ❌             | ❌     | ❌       |
 
 | General Features                                             | vSphere | oVirt / RHV | SCVMM | OpenStack undercloud | IBM Power HMC | KubeVirt / OSV | Nutanix | Proxmox |
@@ -16,8 +16,8 @@
 | Relationship Discovery                                       | ✅      | ✅          | ✅    | ✅                   | ✅            | ✅             | ✅      | ✅      |
 | Drift Comparison                                             | ✅      | ✅          | ✅    | ✅ (Nodes)           | ❌            | ❌             | ❌      | ❌      |
 | VM Genealogy                                                 | ✅      | ✅          | ✅    | ✅                   | ❌            | ✅             | ❌      | ❌      |
-| Capacity & Utilization                                       | ✅      | ✅          | ❌    | ✅                   | ✅            | ❌             | ❌      | ❌      |
-| VM Event Timelines                                           | ✅      | ✅          | ❌    | ❌                   | ✅            | ✅             | ❌      | ❌      |
+| Capacity & Utilization                                       | ✅      | ✅          | ❌    | ✅                   | ✅            | ❌             | ❌      | ✅      |
+| VM Event Timelines                                           | ✅      | ✅          | ❌    | ❌                   | ✅            | ✅             | ❌      | ✅      |
 | Infrastructure Event Timelines                               | ❌      | ❌          | ❌    | ✅                   | ❌            | ❌             | ❌      | ❌      |
 | Reporting                                                    | ✅      | ✅          | ✅    | ✅                   | ✅            | ✅             | ✅      | ❌      |
 | Right Sizing                                                 | ✅      | ✅          | ❌    | ❌                   | ✅            | ❌             | ❌      | ❌      |
@@ -35,21 +35,21 @@
 
 | Operations                                                   | vSphere | oVirt / RHV | SCVMM | OpenStack undercloud    | IBM Power HMC | KubeVirt / OSV | Nutanix | Proxmox |
 | ------------------------------------------------------------ | ------- | ----------- | ----- | ----------------------- | --------------| -------------- | ------- | ------- |
-| VM Remote Console Access (see section below)                 | ✅      | ✅          | ✅    | ❌                      | ❌            | ✅             | ❌      | ❌      |
+| VM Remote Console Access (see section below)                 | ✅      | ✅          | ✅    | ❌                      | ❌            | ✅             | ❌      | ✅      |
 | VM Power Operations                                          | ✅      | ✅          | ✅    | ❌                      | ✅            | ✅             | ✅      | ✅      |
 | VM Provisioning                                              |         |             |       |                         |               |                |         |
 |   &nbsp;&nbsp;&bull; using PXE                               | ✅      | ✅          | ❌    | ❌                      | ❌            | ❌             | ❌      | ❌      |
 |   &nbsp;&nbsp;&bull; using ISO                               | ❌      | ✅          | ❌    | ❌                      | ❌            | ❌             | ❌      | ❌      |
 |   &nbsp;&nbsp;&bull; from Template to VM                     | ✅      | ✅          | ✅    | ❌                      | ✅            | ✅             | ❌      | ❌      |
-|   &nbsp;&nbsp;&bull; from VM to Template                     | ✅      | ✅          | ❌    | ❌                      | ✅            | ❌             | ❌      | ❌      |
+|   &nbsp;&nbsp;&bull; from VM to Template                     | ✅      | ✅          | ❌    | ❌                      | ✅            | ❌             | ❌      | ✅      |
 |   &nbsp;&nbsp;&bull; Clone from VM to VM                     | ✅      | ❌          | ❌    | ❌                      | ❌            | ❌             | ❌      | ❌      |
 |   &nbsp;&nbsp;&bull; Sysprep Windows Templates               | ✅      | ✅          | ❌    | ❌                      | ❌            | ❌             | ❌      | ❌      |
 |   &nbsp;&nbsp;&bull; Cloud-init                              | ❌      | ✅          | ❌    | ❌                      | ❌            | ❌             | ❌      | ❌      |
 | VM Retirement                                                | ✅      | ✅          | ✅    | ❌                      | ✅            | ✅             | ✅      | ✅      |
-| VM Reconfiguration                                           | ✅      | ✅          | ❌    | ❌                      | ❌            | ✅ *           | ❌      | ❌      |
-|   &nbsp;&nbsp;&bull; Disk Addition                           | ✅      | ✅          | ❌    | ❌                      | ❌            | ❌             | ❌      | ❌      |
-|   &nbsp;&nbsp;&bull; Network Interface Add/Remove            | ✅      | ✅          | ❌    | ❌                      | ❌            | ❌             | ❌      | ❌      |
-| VM Snapshot Creation and Removal                             | ✅      | ✅          | ❌    | ❌                      | ❌            | ❌             | ❌      | ❌      |
+| VM Reconfiguration                                           | ✅      | ✅          | ❌    | ❌                      | ❌            | ✅ *           | ❌      | ✅      |
+|   &nbsp;&nbsp;&bull; Disk Addition                           | ✅      | ✅          | ❌    | ❌                      | ❌            | ❌             | ❌      | ✅      |
+|   &nbsp;&nbsp;&bull; Network Interface Add/Remove            | ✅      | ✅          | ❌    | ❌                      | ❌            | ❌             | ❌      | ✅      |
+| VM Snapshot Creation and Removal                             | ✅      | ✅          | ❌    | ❌                      | ❌            | ❌             | ❌      | ✅      |
 | Host Power Operations                                        | ✅      | ❌          | ❌    | ✅                      | ✅            | ❌             | ❌      | ❌      |
 | Node Operations                                              |         |             |       |                         |               | ❌             | ❌      | ❌      |
 |   &nbsp;&nbsp;&bull; Add/Remove Node                         | ❌      | ❌          | ❌    | ✅                      | ❌            | ❌             | ❌      | ❌      |
@@ -79,3 +79,4 @@
 | SCVMM        | N/A             |
 | KubeVirt     | VNC             |
 | OSV          | VNC             |
+| Proxmox      | VNC             |

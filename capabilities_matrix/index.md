@@ -27,4 +27,6 @@
 
 {% include_relative _topics/physical_infrastructure_providers.md %}
 
+{% include_relative _topics/hpc_providers.md %}
+
 {% include_relative _topics/smartstate_analysis.md %}

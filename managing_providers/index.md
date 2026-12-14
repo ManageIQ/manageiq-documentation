@@ -27,6 +27,8 @@ This guide covers working with providers and managers in {{ site.data.product.ti
 
 - Storage managers
 
+- HPC providers
+
 For information on working with the resources that are contained by a provider or manager, see [Managing Infrastructure and Inventory](../managing_infrastructure_and_inventory/index.html).
 
 {% include_relative _topics/infrastructure_providers.md %}
@@ -46,6 +48,8 @@ For information on working with the resources that are contained by a provider o
 {% include_relative _topics/containers_providers.md %}
 
 {% include_relative _topics/storage_providers.md %}
+
+{% include_relative _topics/hpc_providers.md %}
 
 ## Appendix
 

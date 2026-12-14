@@ -44,6 +44,7 @@ Configure the appliance by using the internal appliance console.
 Configuring messaging is required for the appliance setup. It is recommended to configure the broker on the same appliance where your database is configured
 
 **Note:** You can only have one Kafka cluster per region. You can configure a Kafka high-availability cluster with multiple brokers for improved reliability and fault tolerance.
+**Note:** The Kafka package bundled with the {{ site.data.product.title_short }} appliance is built without `Kafka Connect`.  If you require this feature you must use an external Kafka broker.
 
 1. You can either configure the current appliance as a Kafka broker, or point the
    appliance to an existing external Kafka cluster.
